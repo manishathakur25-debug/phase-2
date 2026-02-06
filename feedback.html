@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>feedback</title>
+    <!-- css feedback link -->
+     <link rel="stylesheet" href="feedback.css">
+
+</head>
+<body> 
+    <nav> 
+        <ul class="list"> 
+            <li> <a href="Profile.html"> Profile </a></li>
+            <li> <a href="courses.html"> Courses</a></li>
+            <li> <a href="Grades.html"> Grades</a></li>
+            <li> <a href="feedback.html"> feedback</a></li>
+            <li> <a href="Contact.html"> Contact</a></li>
+      </ul>
+      <br>
+      </nav>
+      <main class="feedback-container">
+    <h1>Submit Feedback</h1>
+
+<form>
+    <label> <h2> Name:</label></h2>
+    <input type="text" placeholder="Enter name"><br><br>
+
+    <label>Email:</label><br><br>
+    <input type="email" placeholder="Type your email here"><br>
+
+    <label>Rating:</label><br><br>
+    <select>
+        <option>Excellent</option><br> 
+        <option>Good</option>
+        <option>Average</option>
+        <option>Poor</option>
+    </select><br>
+
+    <label>Comments:</label><br>
+    <textarea rows="5" cols="30" placeholder="Give your feedback"></textarea><br><br>
+<div class="checkbox">
+     <input type="checkbox" id="agree">
+     <label for="agree">I agree to submit feedback <br><br></label>
+</div>
+    <button type="submit">Submit</button>
+</form>
+</main>
+</body>
+</html>
